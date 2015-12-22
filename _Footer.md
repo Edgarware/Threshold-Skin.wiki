@@ -1,0 +1,1 @@
+If you have any issues not covered here, feel free to ask on the [Steam Community Group](http://steamcommunity.com/groups/thresholdskin).
