@@ -1,7 +1,8 @@
 #Threshold Skin for Steam Wiki
 Welcome to the Wiki! Follow the links below for specific info.
 
-[Customization](https://github.com/Edgarware/Threshold-Skin/wiki/Customization)
+[Customization](http://github.com/Edgarware/Threshold-Skin/wiki/Customization)  
+[Advanced Customization](http://github.com/Edgarware/Threshold-Skin/wiki/Advanced-Customization)
 
 #FAQ
 ###Where's the URL Bar?
