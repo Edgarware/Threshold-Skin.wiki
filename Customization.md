@@ -29,7 +29,7 @@ The default skin hides the URL bar to save space. To bring it back:
 
 Don't forget to also set steam to show the URL Bar, under Settings->Interface->Display Steam URL address bar when available
 
-To hide your user info again, follow the same instructions but copy the contents of `Steam/skins/Threshold/Customization/URL Bar/Hide URL Bar` instead.
+To hide the URL bar again, follow the same instructions but copy the contents of `Steam/skins/Threshold/Customization/URL Bar/Hide URL Bar` instead.
 
 --
 ###Avatar Shape
