@@ -6,7 +6,7 @@ Welcome to the Wiki! Follow the links below for specific info.
 
 #FAQ
 ###Where's the URL Bar?
-The URL Bar was removed from the main window to reduce clutter. The URL of the current page can be found by right clicking on the web page in steam and choosing "Copy Page URL". Having "Display URL Bar" enabled in steam settings still shows the reload/stop button.
+See [the Customization Option](https://github.com/Edgarware/Threshold-Skin/wiki/Customization#url-bar)
 
 --
 ###Where's the Forward button?
