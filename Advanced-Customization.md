@@ -15,6 +15,6 @@ Feel free to submit new accent colors as pull requests to be packaged with the t
 ###Notification Options
 The position and animation of the notifications can be changed based on user preference. Both options can be found in `Steam/skins/Threshold/resources/styles/settings.styles`
 * `Notifications.PanelPosition` is the location of the notification. Options are `BottomRight`,`BottomLeft`,`TopRight`, and `TopLeft`.
-* `Notifications.SlideDirection` is the direction the notification animates from. Options are `Horizontal` and `Vertical`.
+* `Notifications.SlideDirection` is the direction the notification animates from. Options are `Horizontal`, `Vertical`, or `None`.
 
 The amount of time the notification is displayed, fades in, and fades out are also customizable, as well as how many notifications can appear at once.
