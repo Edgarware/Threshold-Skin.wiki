@@ -21,17 +21,6 @@ The sidebar can be resized to be smaller and only contain icons. To make this ch
 To change back to the larger, default sidebars, follow the same instructions but copy the contents of `Steam/skins/Threshold/Customization/Sidebar Width/Expanded Sidebar` instead.
 
 --
-###URL Bar
-The default skin hides the URL bar to save space. To bring it back: 
-* Copy the contents of `Steam/skins/Threshold/Customization/URL Bar/Show URL Bar` to `Steam/skins/Threshold`.
-* Select "Replace Files" when prompted.
-* Restart Steam.
-
-Don't forget to also set steam to show the URL Bar, under Settings->Interface->Display Steam URL address bar when available
-
-To hide the URL bar again, follow the same instructions but copy the contents of `Steam/skins/Threshold/Customization/URL Bar/Hide URL Bar` instead.
-
---
 ###Avatar Shape
 The circular avatar icons can be reverted back to the stock square shape by:
 * Copy the contents of `Steam/skins/Threshold/Customization/Avatar Shape/Square` to `Steam/skins/Threshold`.
