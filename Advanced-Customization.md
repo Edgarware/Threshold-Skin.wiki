@@ -5,7 +5,7 @@ In addition to the preset options for accent colors, users can also create new o
 
 	    //include "resource/styles/colors/cobalt.styles"
 	    include "resource/styles/colors/newcolor.styles"
-* Modify the new color style file you've created to change the colors of elements
+* Modify the new color style file you've created to change the colors of elements. VGUI defines colors as RGBA
 
 A quick explanation of each color's use is included in the comments, and a more in-depth explanation can be found in `Steam/skins/Threshold/resources/styles/colors/_ColorGuide.txt`
 
