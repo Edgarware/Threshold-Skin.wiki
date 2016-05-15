@@ -12,6 +12,13 @@ Like Windows 10, the titlebars can be changed to compliment the accent color. To
 * Save the file and Restart Steam.
 
 --
+###Windows Outlines
+By default, the skin does not add outlines to open windows. Outlines can be added by:
+* Open `Steam/skins/Threshold/config.ini` in your choice of text editor (notepad, word, etc.)
+* In the "Window Outlines" section, add two forward slashes (comment) to the "include" line. 
+* Save the file and Restart Steam.
+
+--
 ###Sidebar Size
 The sidebar can be resized to be smaller and only contain icons. To make this change:
 * Copy the contents of `Steam/skins/Threshold/Customization/Sidebar Width/Collapsed Sidebar` to `Steam/skins/Threshold`.
