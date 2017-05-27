@@ -1,4 +1,6 @@
 ### Colors
+![Accent Colors Preview](/images/colors.PNG)
+
 Threshold comes with multiple different accent colors. To change from the default "Cobalt", follow these steps:
 * Open `Steam/skins/Threshold/config.ini` in your choice of text editor (notepad, word, etc.)
 * In the "Accent Color" section, remove the slashes in front of (uncomment) the color of your choice, and add them back to the choice you don't want. All colors but your choice should have slashes.
@@ -6,6 +8,8 @@ Threshold comes with multiple different accent colors. To change from the defaul
 
 ___
 ### Titlebars
+![Colored Titlebar Preview](/images/titlebar.png)
+
 Like Windows 10, the titlebars can be changed to compliment the accent color. To change to accent colored titlebars:
 * Open `Steam/skins/Threshold/config.ini` in your choice of text editor (notepad, word, etc.)
 * In the "Titlebar Color" section, add two forward slashes (comment) to the "include" line. 
@@ -13,22 +17,17 @@ Like Windows 10, the titlebars can be changed to compliment the accent color. To
 
 ___
 ### Windows Outlines
+![Window Outline Preview](/images/winoutline.PNG)
+
 By default, the skin does not add outlines to open windows. Outlines can be added by:
 * Open `Steam/skins/Threshold/config.ini` in your choice of text editor (notepad, word, etc.)
 * In the "Window Outlines" section, add two forward slashes (comment) to the "include" line. 
 * Save the file and Restart Steam.
 
 ___
-### Sidebar Size
-The sidebar can be resized to be smaller and only contain icons. To make this change:
-* Copy the contents of `Steam/skins/Threshold/Customization/Sidebar Width/Collapsed Sidebar` to `Steam/skins/Threshold`.
-* Select "Replace Files" when prompted.
-* Restart Steam.
-
-To change back to the larger, default sidebars, follow the same instructions but copy the contents of `Steam/skins/Threshold/Customization/Sidebar Width/Expanded Sidebar` instead.
-
-___
 ### Avatar Shape
+![Square Avatar Preview](/image/avatar.PNG)
+
 The circular avatar icons can be reverted back to the stock square shape by:
 * Copy the contents of `Steam/skins/Threshold/Customization/Avatar Shape/Square` to `Steam/skins/Threshold`.
 * Select "Replace Files" when prompted.
@@ -37,10 +36,37 @@ The circular avatar icons can be reverted back to the stock square shape by:
 To change back to the circle avatars, follow the same instructions but copy the contents of `Steam/skins/Threshold/Customization/Avatar Shape/Circle` instead.
 
 ___
-### Account name
-By default, your account name is shown next to your avatar. This can be removed by performing the following:
-* Copy the contents of `Steam/skins/Threshold/Customization/Account Name/Hide Account Name` to `Steam/skins/Threshold`.
+### Sidebar Size*
+![Sidebar Size Preview](/images/sidebar.png)
+
+The sidebar can be resized to be smaller and only contain icons. To make this change:
+* Copy the contents of `Steam/skins/Threshold/Customization/Collapsed Sidebar` to `Steam/skins/Threshold`.
 * Select "Replace Files" when prompted.
 * Restart Steam.
 
-To bring back the account name, follow the same instructions but copy the contents of `Steam/skins/Threshold/Customization/Account Name/Show Account Name` instead.
+___
+### "Add Games" Button*
+![Add Games Preview](/images/add.PNG)
+
+The button to add non-steam games or to redeem game keys is hidden by default. To bring it back:
+* Copy the contents of `Steam/skins/Threshold/Customization/Add Games Button` to `Steam/skins/Threshold`.
+* Select "Replace Files" when prompted.
+* Restart Steam.
+
+___
+### No Downloads Button*
+![No Downloads Preview](/images/downloadbutton.PNG)
+
+The button for :
+* Copy the contents of `Steam/skins/Threshold/Customization/No Downloads Button` to `Steam/skins/Threshold`.
+* Select "Replace Files" when prompted.
+* Restart Steam.
+
+___
+### Switch Bottom Bar*
+![Switch Bottom Preview](/images/bottombar.PNG)
+
+You can switch the order of items on the bottom bar based on preference:
+
+
+*- All the marked options have additional folders for combinations of options. To use multiple options at once, 
